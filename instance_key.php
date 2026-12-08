@@ -1,0 +1,2 @@
+<?php
+return 'ada1b9d3a46ddb96ce26cee479041c2589a5d90d17ced33fd4439c6ccecc30e1';
